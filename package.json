@@ -10,7 +10,8 @@
     "typecheck": "tsc --noEmit",
     "report": "playwright show-report",
     "codegen": "playwright codegen",
-    "clean:cache": "node -e \"require('node:fs').rmSync('.cache', { recursive: true, force: true })\""
+    "clean:cache": "node -e \"require('node:fs').rmSync('.cache', { recursive: true, force: true })\"",
+    "pay": "node tools/pay-website.mjs"
   },
   "devDependencies": {
     "@playwright/test": "^1.53.0",
